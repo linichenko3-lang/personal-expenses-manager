@@ -1,19 +1,10 @@
-<!DOCTYPE html>
-<html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <title>{{ title }}</title>
-</head>
-<body>
-    <h1>Контакти</h1>
-    <p>email:lin_ta@ukr.net</p>
-    <p>телефон: +380 66 864 64 74</p>
-    <nav>
-        <ul>
-            <li><a href="{% url 'home' %}">Головна</a></li>
-            <li><a href="{% url 'about' %}">Про нас</a></li>
-            <li><a href="{% url 'contacts' %}">Контакти</a></li>
-        </ul>
-    </nav>
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block title %}Контакти{% endblock %}
+
+{% block content %}
+    <h1>{{ title }}</h1>
+
+    <p>Email: {{ email }}</p>
+    <p>Телефон: {{ phone }}</p>
+{% endblock %}

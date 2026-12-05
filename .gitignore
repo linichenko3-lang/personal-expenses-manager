@@ -224,3 +224,6 @@ __marimo__/
 
 # Логи
 *.log
+
+# Django static files
+staticfiles/

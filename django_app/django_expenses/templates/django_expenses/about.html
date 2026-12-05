@@ -1,19 +1,16 @@
-<!DOCTYPE html>
-<html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <title>Про Expense Tracker</title>
-</head>
-<body>
+{% extends "base.html" %}
+
+{% block title %}Про Expense Tracker{% endblock %}
+
+{% block content %}
     <h1>Expense Tracker</h1>
     <p>Мій застосунок для обліку доходів і витрат.</p>
- <nav>
+
+    <nav>
         <ul>
             <li><a href="{% url 'home' %}">Головна</a></li>
             <li><a href="{% url 'about' %}">Про нас</a></li>
             <li><a href="{% url 'contacts' %}">Контакти</a></li>
         </ul>
     </nav>
-</body>
-</html>
-
+{% endblock %}
